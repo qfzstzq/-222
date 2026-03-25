@@ -1,0 +1,21 @@
+{
+  "name": "RM Sentry Nav",
+  "image": "ghcr.io/smbupolarbear/rmu_gazebo_simulator:latest",
+  "runArgs": [
+    "--gpus=all",
+    "-e DISPLAY=${env:DISPLAY}",
+    "-v /tmp/.X11-unix:/tmp/.X11-unix",
+    "--network=host"
+  ],
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-vscode.cpptools",
+        "ms-python.python",
+        "ms-azuretools.vscode-docker"
+      ]
+    }
+  },
+  "workspaceMount": "source=${localWorkspaceFolder},target=/workspace,type=bind",
+  "workspaceFolder": "/workspace"
+}
